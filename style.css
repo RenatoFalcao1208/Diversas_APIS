@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    padding: 20px;
+    overflow: hidden;
+}
+
+/* Div de fundo sempre visível e transicionável */
+.bg {
+    position: fixed;
+    top:0; left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+    transition: opacity 0.8s ease-in-out, background 1.5s ease-in-out;
+    opacity: 0; /* inicia invisível */
+}
+
+/* Temas de fundo */
+body.nascer .bg { background: linear-gradient(135deg, #ff9a9e, #fad0c4);}
+body.dia .bg { background: linear-gradient(135deg, #56ccf2, #2f80ed);}
+body.por .bg { background: linear-gradient(135deg, #f2994a, #f2c94c);}
+body.noite .bg { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);}
+
+/* Conteúdo */
+.content {
+    opacity: 0; /* inicia invisível */
+    transition: opacity 0.8s ease-in-out;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2.6rem;
+    font-weight: 600;
+}
+
+label, p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+    font-weight: 400;
+}
+
+#valorDolar, #valorMaiorDolar, #valorMenorDolar, #temperatura {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+button {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 14px 26px;
+    margin: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #fff;
+    color: #000;
+    transform: translateY(-2px) scale(1.05);
+}
+
+input {
+    padding: 12px 16px;
+    margin: 8px 0 16px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    text-align: center;
+}
